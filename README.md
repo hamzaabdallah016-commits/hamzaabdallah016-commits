@@ -9,7 +9,7 @@ Founder of <a href="https://businessos.app"><b>BusinessOS</b></a> · Student at 
 <p align="center">
   <a href="https://www.linkedin.com/in/hamza-abdallah-59117b455/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://businessos.app"><img src="https://img.shields.io/badge/BusinessOS-7C3AED?style=for-the-badge" alt="BusinessOS"/></a>
-  <a href="https://albashiracademy.com"><img src="https://img.shields.io/badge/Al%20Bechir%20Academy-B8860B?style=for-the-badge" alt="Al Bechir Academy"/></a>
+  <a href="https://albashiracademy.com"><img src="https://img.shields.io/badge/Al_Bechir_Academy-B8860B?style=for-the-badge" alt="Al Bechir Academy"/></a>
 </p>
 
 ---
@@ -59,7 +59,7 @@ Founder of <a href="https://businessos.app"><b>BusinessOS</b></a> · Student at 
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Responsive-0EA5E9?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Responsive-0EA5E9?style=flat-square&logo=css&logoColor=white"/>
       </p>
     </td>
   </tr>
@@ -73,14 +73,6 @@ Founder of <a href="https://businessos.app"><b>BusinessOS</b></a> · Student at 
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hamzaabdallah016-commits&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamzaabdallah016-commits&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
----
 
 <p align="center">
   💬 <b>Need a website or a web app that people enjoy using? Let's talk!</b><br/>
