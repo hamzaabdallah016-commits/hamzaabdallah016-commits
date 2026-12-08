@@ -9,7 +9,7 @@ Founder of <a href="https://businessos.app"><b>BusinessOS</b></a> · Student at 
 <p align="center">
   <a href="https://www.linkedin.com/in/hamza-abdallah-59117b455/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://businessos.app"><img src="https://img.shields.io/badge/BusinessOS-7C3AED?style=for-the-badge" alt="BusinessOS"/></a>
-  <a href="https://albashiracademy.com"><img src="https://img.shields.io/badge/Al_Bechir-Academy-B8860B?style=for-the-badge" alt="Al Bechir Academy"/></a>
+  <a href="https://albashiracademy.com"><img src="https://img.shields.io/badge/Al_Bechir_Academy-D4A017?style=for-the-badge" alt="Al Bechir Academy"/></a>
 </p>
 
 ---
